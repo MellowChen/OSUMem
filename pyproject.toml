@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osu-mem"
+version = "0.1.0"
+description = "OSU-Mem reproduction benchmark for overlapping semantic unit memory retrieval"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.20",
+]
+
+[project.optional-dependencies]
+plots = [
+    "matplotlib>=3.5",
+]
+all = [
+    "matplotlib>=3.5",
+]
+
